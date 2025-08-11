@@ -1,0 +1,19 @@
+{
+    "files": {
+        "C:/Users/Dell/Desktop/hii.txt": {
+            "hash": "3ff90f5d8960d2884bd600726dd6ae831d0b14ac7a1c925b325fd0fcb2cdce77",
+            "whitelisted_users": [
+                "ashajyothigouni@gmail.com"
+            ],
+            "tampering_attempts": {}
+        },
+        "C:/Users/Dell/Desktop/hlo.txt": {
+            "hash": "e6a2b2fadb9d32a5f9e1ea0951d677584399de65be4978aff95e9edd4bba7619",
+            "whitelisted_users": [
+                "ashajyothigouni@gmail.com"
+            ],
+            "tampering_attempts": {}
+        }
+    },
+    "blacklisted_ips": []
+}
